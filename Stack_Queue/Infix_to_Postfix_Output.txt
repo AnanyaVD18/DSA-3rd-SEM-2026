@@ -1,1 +1,8 @@
 Infix_to_Postfix_Output.txt
+INFIX TO POSTFIX CONVERSION
+
+Sample Input:
+A+B*C
+
+Sample Output:
+ABC*+
