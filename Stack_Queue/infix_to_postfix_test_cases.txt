@@ -1,0 +1,24 @@
+Test Case 1
+
+Input: "A+B"
+Expected Output: "AB+"
+
+Test Case 2
+
+Input: "A+B*C"
+Expected Output: "ABC*+"
+
+Test Case 3
+
+Input: "(A+B)*C"
+Expected Output: "AB+C*"
+
+Test Case 4
+
+Input: "A*B+C"
+Expected Output: "AB*C+"
+
+Test Case 5
+
+Input: "A+B-C"
+Expected Output: "AB+C-"
