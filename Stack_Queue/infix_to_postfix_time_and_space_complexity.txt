@@ -1,0 +1,13 @@
+TIME AND SPACE COMPLEXITY
+
+Time Complexity
+
+- O(n)
+- Reason: The expression is scanned once from left to right. Each symbol is pushed and popped from the stack at most once.
+
+Space Complexity
+
+- O(n)
+- Reason: The stack and postfix expression may require space proportional to the length of the input expression.
+
+Here, n represents the number of symbols in the infix expression.
