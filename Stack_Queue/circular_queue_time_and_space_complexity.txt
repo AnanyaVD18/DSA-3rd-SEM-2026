@@ -1,0 +1,31 @@
+TIME AND SPACE COMPLEXITY
+
+1. Insert Operation
+
+- Time Complexity: O(1)
+- Reason: Insertion takes constant time using the modulo operator.
+
+2. Delete Operation
+
+- Time Complexity: O(1)
+- Reason: Deletion updates the front pointer directly.
+
+3. Display Operation
+
+- Time Complexity: O(n)
+- Reason: It traverses all elements in the queue.
+
+4. Queue Full Check
+
+- Time Complexity: O(1)
+
+5. Queue Empty Check
+
+- Time Complexity: O(1)
+
+Space Complexity
+
+- O(n)
+- Reason: An array of fixed size MAX is used to store queue elements.
+
+Here, n represents the number of elements in the queue.
