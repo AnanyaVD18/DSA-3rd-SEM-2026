@@ -1,0 +1,22 @@
+CIRCULAR QUEUE IMPLEMENTATION
+
+1. Insert
+2. Delete
+3. Display
+4. Exit
+
+Sample Operations:
+
+Insert 10
+Insert 20
+Insert 30
+
+Queue elements:
+10 20 30
+
+Delete: 10
+
+Queue after deletion:
+20 30
+
+Program executed successfully.
