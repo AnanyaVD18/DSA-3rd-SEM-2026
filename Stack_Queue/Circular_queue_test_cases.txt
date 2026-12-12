@@ -1,0 +1,66 @@
+CIRCULAR QUEUE – TEST CASES
+
+Test Case 1: Insert Elements
+
+Input:
+1
+10
+1
+20
+1
+30
+3
+
+Expected Output:
+Elements inserted successfully.
+Circular Queue elements are:
+cqueue[0] = 10
+cqueue[1] = 20
+cqueue[2] = 30
+
+Test Case 2: Delete Element
+
+Input:
+2
+
+Expected Output:
+The deleted element from Circular Queue is 10.
+
+Test Case 3: Display After Deletion
+
+Input:
+3
+
+Expected Output:
+Circular Queue elements are:
+cqueue[1] = 20
+cqueue[2] = 30
+
+Test Case 4: Demonstrate Overflow
+
+Input:
+1
+40
+1
+50
+1
+60
+4
+
+Expected Output:
+Circular Queue is Overflow
+
+Test Case 5: Demonstrate Underflow
+
+Delete all remaining elements and try deleting once more.
+
+Expected Output:
+Circular Queue is Underflow
+
+Test Case 6: Exit
+
+Input:
+6
+
+Expected Output:
+Exiting Program...
