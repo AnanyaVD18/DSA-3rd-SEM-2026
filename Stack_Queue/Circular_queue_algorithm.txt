@@ -1,0 +1,48 @@
+Algorithm: Circular Queue Using Array
+
+1. Start.
+2. Initialize "f = -1" and "r = -1".
+3. Display the Circular Queue menu:
+   - Insert
+   - Delete
+   - Display
+   - Demonstrate Overflow
+   - Demonstrate Underflow
+   - Exit
+4. Read the user's choice.
+
+For Insert (Choice 1):
+5. Check whether the Circular Queue is full using "queuefull()".
+6. If full, display "Circular Queue is Overflow".
+7. Otherwise:
+
+- Read the element.
+- If "f == -1", set "f = 0".
+- Update "r = (r + 1) % MAX".
+- Insert the element at "cqueue[r]".
+- Display success message.
+
+For Delete (Choice 2):
+8. Check whether the queue is empty using "queueempty()".
+9. If empty, display Underflow.
+10. Otherwise:
+- Store "cqueue[f]" in "element".
+- If "f == r", set both "f" and "r" to "-1".
+- Otherwise, update "f = (f + 1) % MAX".
+- Display the deleted element.
+
+For Display (Choice 3):
+11. If the queue is empty, display an empty message.
+12. Otherwise, display all elements from "f" to "r" using circular traversal.
+
+For Overflow (Choice 4):
+13. Check whether the queue is full and display the appropriate message.
+
+For Underflow (Choice 5):
+14. Check whether the queue is empty. If empty, call the delete operation to demonstrate Underflow.
+
+For Exit (Choice 6):
+15. Display the exit message and terminate the program.
+
+16. Repeat the menu until the user selects Exit.
+17. Stop.
