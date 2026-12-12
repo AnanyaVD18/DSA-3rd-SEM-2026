@@ -1,0 +1,16 @@
+Algorithm: Infix to Postfix Conversion
+
+1. Start.
+2. Read the infix expression.
+3. Initialize an empty stack.
+4. Push "#" onto the stack.
+5. Scan the infix expression from left to right.
+6. If the scanned symbol is an operand, add it to the postfix expression.
+7. If the symbol is an opening parenthesis "(", push it onto the stack.
+8. If the symbol is a closing parenthesis ")", pop operators from the stack and add them to the postfix expression until "(" is encountered.
+9. If the symbol is an operator, compare its precedence with the operator at the top of the stack.
+10. Pop operators with higher or equal precedence and add them to the postfix expression. Then push the current operator.
+11. Repeat until the entire infix expression is scanned.
+12. Pop the remaining operators and add them to the postfix expression.
+13. Display the postfix expression.
+14. Stop.
