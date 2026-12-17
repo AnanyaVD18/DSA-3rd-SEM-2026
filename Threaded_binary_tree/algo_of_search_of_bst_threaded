@@ -1,0 +1,11 @@
+1. Start.
+2. Create an empty Inorder Threaded Binary Search Tree.
+3. Read the number of elements.
+4. Insert the elements into the tree.
+5. Read the element to be searched.
+6. Start searching from the root.
+7. If the element matches the current node, display that the element is found.
+8. If the element is smaller, move to the left child if it is not a thread.
+9. If the element is larger, move to the right child if it is not a thread.
+10. If the element is not found, display an appropriate message.
+11. Stop.
