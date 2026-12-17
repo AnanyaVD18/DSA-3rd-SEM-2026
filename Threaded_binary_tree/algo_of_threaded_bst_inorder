@@ -1,0 +1,12 @@
+1. Start.
+2. Define a structure containing data, left pointer, right pointer, and thread indicators.
+3. Read the number of elements.
+4. Create a new node for each element using dynamic memory allocation.
+5. Insert the elements into the threaded binary search tree.
+6. Set the left and right threads to their inorder predecessor and successor.
+7. Start traversal from the leftmost node.
+8. Display the current node.
+9. If the right pointer is a thread, follow the right thread.
+10. Otherwise, move to the leftmost node of the right subtree.
+11. Repeat until all nodes are visited.
+12. Stop.
