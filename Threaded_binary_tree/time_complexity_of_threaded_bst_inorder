@@ -1,0 +1,12 @@
+TIME COMPLEXITY
+
+1. Insertion – O(h) per element.
+2. Inorder Traversal – O(n).
+3. Creating n nodes – O(n²) in the worst case.
+
+SPACE COMPLEXITY
+
+1. Tree Storage – O(n).
+2. Inorder Traversal – O(1).
+
+Where n is the number of nodes and h is the height of the tree.
