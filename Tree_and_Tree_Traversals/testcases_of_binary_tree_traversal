@@ -1,0 +1,51 @@
+TEST CASE 1
+
+Input:
+
+Enter your choice: 1
+Enter number of nodes: 7
+Enter elements:
+1 2 3 4 5 6 7
+
+Enter your choice: 2
+Enter your choice: 3
+Enter your choice: 4
+Enter your choice: 5
+
+Output:
+
+Binary Tree created successfully
+
+Preorder: 1 2 4 5 3 6 7
+
+Inorder: 4 2 5 1 6 3 7
+
+Postorder: 4 5 2 6 7 3 1
+
+Program exited successfully.
+
+TEST CASE 2
+
+Input:
+
+Enter your choice: 1
+Enter number of nodes: 5
+Enter elements:
+10 20 30 40 50
+
+Enter your choice: 2
+Enter your choice: 3
+Enter your choice: 4
+Enter your choice: 5
+
+Output:
+
+Binary Tree created successfully
+
+Preorder: 10 20 40 50 30
+
+Inorder: 40 20 50 10 30
+
+Postorder: 40 50 20 30 10
+
+Program exited successfully.
