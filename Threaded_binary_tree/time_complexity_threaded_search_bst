@@ -1,0 +1,10 @@
+Time Complexity:
+
+- Insertion: O(h) per element.
+- Searching: O(h), where h is the height of the tree.
+- Building the tree: O(n²) in the worst case.
+
+Space Complexity:
+
+- Tree storage: O(n).
+- Auxiliary space for searching: O(1).
