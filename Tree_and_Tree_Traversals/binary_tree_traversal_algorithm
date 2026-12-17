@@ -1,0 +1,67 @@
+ALGORITHM
+
+1. createNode()
+
+1. Start.
+2. Allocate memory for a new node using malloc().
+3. Store the given element in the node.
+4. Set left and right pointers to NULL.
+5. Return the new node.
+6. Stop.
+
+2. createTree()
+
+1. Start.
+2. Create a new node for the given element.
+3. If root is NULL, make the new node as root.
+4. Otherwise, insert the root into a queue.
+5. Remove a node from the queue.
+6. If its left child is NULL, insert the new node as its left child.
+7. Otherwise, insert its left child into the queue.
+8. If its right child is NULL, insert the new node as its right child.
+9. Otherwise, insert its right child into the queue.
+10. Repeat until the new node is inserted.
+11. Return the root.
+12. Stop.
+
+3. preorder()
+
+1. Start.
+2. Check whether the root is not NULL.
+3. Display the root element.
+4. Traverse the left subtree recursively.
+5. Traverse the right subtree recursively.
+6. Stop.
+
+4. inorder()
+
+1. Start.
+2. Check whether the root is not NULL.
+3. Traverse the left subtree recursively.
+4. Display the root element.
+5. Traverse the right subtree recursively.
+6. Stop.
+
+5. postorder()
+
+1. Start.
+2. Check whether the root is not NULL.
+3. Traverse the left subtree recursively.
+4. Traverse the right subtree recursively.
+5. Display the root element.
+6. Stop.
+
+6. main()
+
+1. Start.
+2. Display the menu with the following options:
+   a. Create Binary Tree.
+   b. Preorder Traversal.
+   c. Inorder Traversal.
+   d. Postorder Traversal.
+   e. Exit.
+3. Read the user's choice.
+4. Perform the selected operation using a switch statement.
+5. If the choice is 5, terminate the program.
+6. Otherwise, repeat the menu.
+7. Stop.
