@@ -1,0 +1,19 @@
+Test Case 1:
+
+Input:
+Number of elements: 5
+Elements: 20 10 30 5 15
+Search element: 15
+
+Output:
+15 found in the tree.
+
+Test Case 2:
+
+Input:
+Number of elements: 5
+Elements: 20 10 30 5 15
+Search element: 25
+
+Output:
+25 not found in the tree.
