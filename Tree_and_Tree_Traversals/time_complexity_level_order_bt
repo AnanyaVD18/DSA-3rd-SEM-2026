@@ -1,0 +1,17 @@
+TIME COMPLEXITY
+
+1. createNode() – O(1)
+2. createTree() – O(n) for one insertion.
+3. Level Order Traversal – O(n)
+
+SPACE COMPLEXITY
+
+1. Binary Tree Storage – O(n)
+2. Queue – O(n)
+
+Overall Time Complexity:
+
+- Creating n nodes – O(n²) in the given implementation.
+- Level Order Traversal – O(n).
+
+Overall Space Complexity: O(n).
