@@ -1,0 +1,21 @@
+TEST CASE 1
+
+Input:
+
+- Number of nodes: 7
+- Elements: 1 2 3 4 5 6 7
+
+Expected Output:
+
+Level Order Traversal: 1 2 3 4 5 6 7
+
+TEST CASE 2
+
+Input:
+
+- Number of nodes: 5
+- Elements: 10 20 30 40 50
+
+Expected Output:
+
+Level Order Traversal: 10 20 30 40 50
