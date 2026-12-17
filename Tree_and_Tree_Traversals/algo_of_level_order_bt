@@ -1,0 +1,52 @@
+ALGORITHM
+
+1. createNode()
+
+1. Start.
+2. Allocate memory for a new node using malloc().
+3. Store the given element in the node.
+4. Set left and right pointers to NULL.
+5. Return the new node.
+6. Stop.
+
+2. createTree()
+
+1. Start.
+2. Create a new node for the given element.
+3. If the root is NULL, make the new node as root.
+4. Otherwise, insert the root into a queue.
+5. Remove a node from the front of the queue.
+6. If its left child is NULL, insert the new node as its left child.
+7. Otherwise, insert its left child into the queue.
+8. If its right child is NULL, insert the new node as its right child.
+9. Otherwise, insert its right child into the queue.
+10. Repeat until the new node is inserted.
+11. Return the root.
+12. Stop.
+
+3. levelOrder()
+
+1. Start.
+2. Check whether the root is NULL.
+3. If the root is NULL, display "Binary Tree is Empty".
+4. Otherwise, insert the root into the queue.
+5. Repeat until the queue becomes empty:
+   a. Remove the front node from the queue.
+   b. Display the node's data.
+   c. If the left child exists, insert it into the queue.
+   d. If the right child exists, insert it into the queue.
+6. Continue until all nodes are visited.
+7. Stop.
+
+4. main()
+
+1. Start.
+2. Display the menu:
+   a. Create Binary Tree.
+   b. Level Order Traversal.
+   c. Exit.
+3. Read the user's choice.
+4. Perform the selected operation using a switch statement.
+5. If the choice is 3, terminate the program.
+6. Otherwise, repeat the menu.
+7. Stop.
