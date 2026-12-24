@@ -1,0 +1,14 @@
+1. Start.
+2. Define a structure containing data, left pointer and right pointer.
+3. Initialize root as NULL.
+4. Display the menu.
+5. Create BST by inserting integer elements.
+6. If the tree is empty, make the new node as root.
+7. If the element is smaller, insert it into the left subtree.
+8. If the element is greater, insert it into the right subtree.
+9. Ignore duplicate elements.
+10. Perform Inorder, Preorder and Postorder traversals.
+11. Search for a given KEY using BST properties.
+12. Display whether the key is present or not.
+13. Repeat until Exit is selected.
+14. Stop.
