@@ -1,0 +1,28 @@
+program1)
+Develop a Program in C for an Employee Record Management System using Hashing with the following operations:
+
+a. Create a hash table to store employee records using Employee ID as the key.
+
+b. Insert employee records into the hash table using the hash function H(K) = K mod m.
+
+c. Resolve collisions using Linear Probing.
+
+d. Search for an employee record using a given Employee ID and display the employee details.
+
+e. Display the contents of the hash table along with the corresponding memory locations.
+
+f. Exit.
+program2)
+Develop a menu-driven Program in C to implement a Hash Table using Separate Chaining with the following operations:
+
+a. Create a hash table to store integer elements.
+
+b. Insert elements into the hash table using the hash function H(K) = K mod m.
+
+c. Resolve collisions using Separate Chaining (Linked Lists).
+
+d. Search for a given element in the hash table and display an appropriate message.
+
+e. Display the contents of the hash table along with their corresponding locations.
+
+f. Exit.
