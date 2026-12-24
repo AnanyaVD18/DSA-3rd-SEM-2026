@@ -1,0 +1,43 @@
+TEST CASE 1: INSERT ELEMENTS
+
+Input:
+21, 31, 41, 12
+
+Expected Output:
+
+1: 21 -> 31 -> 41 -> NULL
+2: 12 -> NULL
+
+
+TEST CASE 2: SEARCH EXISTING ELEMENT
+
+Input:
+31
+
+Expected Output:
+Element found
+
+
+TEST CASE 3: SEARCH NON-EXISTING ELEMENT
+
+Input:
+50
+
+Expected Output:
+Element not found
+
+
+TEST CASE 4: DISPLAY HASH TABLE
+
+Expected Output:
+
+0: NULL
+1: 21 -> 31 -> 41 -> NULL
+2: 12 -> NULL
+3: NULL
+4: NULL
+5: NULL
+6: NULL
+7: NULL
+8: NULL
+9: NULL
