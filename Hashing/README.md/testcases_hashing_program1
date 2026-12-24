@@ -1,0 +1,73 @@
+TEST CASE 1: INSERT EMPLOYEE
+
+Input:
+Employee ID: 121
+Employee Name: ram
+Salary: 25000
+
+Expected Output:
+Employee inserted at location 1
+
+
+TEST CASE 2: INSERT EMPLOYEE WITH COLLISION
+
+Input:
+Employee ID: 131
+Employee Name: anu
+Salary: 26000
+
+Expected Output:
+Employee inserted at location 2
+
+
+TEST CASE 3: SEARCH EXISTING EMPLOYEE
+
+Input:
+Employee ID: 121
+
+Expected Output:
+Employee Found!
+ID: 121
+Name: ram
+Salary: 25000.00
+
+
+TEST CASE 4: SEARCH NON-EXISTING EMPLOYEE
+
+Input:
+Employee ID: 141
+
+Expected Output:
+Employee not found!
+
+
+TEST CASE 5: DISPLAY HASH TABLE
+
+Expected Output:
+
+Location    ID       Name       Salary
+0           Empty
+1           121      ram        25000.00
+2           131      anu        26000.00
+3           Empty
+4           Empty
+5           Empty
+6           Empty
+7           Empty
+8           Empty
+9           Empty
+
+
+TEST CASE 6: DUPLICATE EMPLOYEE ID
+
+Input:
+Employee ID: 121
+
+Expected Output:
+Employee ID already exists!
+
+
+TEST CASE 7: HASH TABLE FULL
+
+Expected Output:
+Hash table is full!
