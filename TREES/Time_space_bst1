@@ -1,0 +1,15 @@
+BST Creation:
+O(n²) – Worst case
+
+Inorder Traversal:
+O(n)
+
+Preorder Traversal:
+O(n)
+
+Postorder Traversal:
+O(n)
+
+Searching:
+O(n) – Worst case
+O(log n) – Average case (balanced BST)
