@@ -1,0 +1,33 @@
+Test Case 1:
+
+Input:
+Number of vertices: 4
+
+Adjacency Matrix:
+0 1 1 0
+1 0 0 1
+1 0 0 1
+0 1 1 0
+
+Starting vertex: 1
+
+Expected Output:
+DFS Traversal:
+1 2 4 3
+
+
+Test Case 2:
+
+Input:
+Number of vertices: 3
+
+Adjacency Matrix:
+0 1 0
+1 0 1
+0 1 0
+
+Starting vertex: 2
+
+Expected Output:
+DFS Traversal:
+2 1 3
