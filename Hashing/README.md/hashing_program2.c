@@ -1,3 +1,4 @@
+
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -14,7 +15,6 @@ struct node *hash[SIZE] = {NULL};
 void insert()
 {
     int key, index;
-
     struct node *temp, *newnode;
 
     printf("Enter the element: ");
@@ -53,14 +53,12 @@ void insert()
 void search()
 {
     int key, index;
-
     struct node *temp;
 
     printf("Enter element to search: ");
     scanf("%d", &key);
 
     index = key % SIZE;
-
     temp = hash[index];
 
     while (temp != NULL)
@@ -80,7 +78,6 @@ void search()
 void display()
 {
     int i;
-
     struct node *temp;
 
     printf("\nHash Table:\n");
@@ -117,3 +114,25 @@ int main()
 
         switch (choice)
         {
+            case 1:
+                insert();
+                break;
+
+            case 2:
+                search();
+                break;
+
+            case 3:
+                display();
+                break;
+
+            case 4:
+                exit(0);
+
+            default:
+                printf("Invalid choice\n");
+        }
+    }
+
+    return 0;
+}
