@@ -1,0 +1,12 @@
+1. Start.
+2. Read the number of vertices.
+3. Read the adjacency matrix.
+4. Read the starting vertex.
+5. Initialize all vertices as unvisited.
+6. Call DFS with the starting vertex.
+7. Mark the current vertex as visited.
+8. Display the current vertex.
+9. Check all adjacent vertices.
+10. If an adjacent vertex is unvisited, recursively call DFS.
+11. Repeat until all reachable vertices are visited.
+12. Stop.
