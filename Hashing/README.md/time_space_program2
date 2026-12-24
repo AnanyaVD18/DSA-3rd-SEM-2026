@@ -1,0 +1,15 @@
+Hash Function: O(1)
+
+Insertion:
+Average Case: O(1)
+Worst Case: O(n)
+
+Searching:
+Average Case: O(1)
+Worst Case: O(n)
+
+Display: O(n + m)
+
+Where:
+n = Number of elements
+m = Size of hash table
