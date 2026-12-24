@@ -1,0 +1,15 @@
+1. Start.
+2. Read the number of vertices.
+3. Read the adjacency matrix.
+4. Read the starting vertex.
+5. Initialize all vertices as unvisited.
+6. Mark the starting vertex as visited.
+7. Insert the starting vertex into the queue.
+8. Repeat while the queue is not empty:
+   a. Delete a vertex from the queue.
+   b. Display the vertex.
+   c. Check all adjacent vertices.
+   d. If an adjacent vertex is unvisited:
+      - Mark it as visited.
+      - Insert it into the queue.
+9. Stop.
