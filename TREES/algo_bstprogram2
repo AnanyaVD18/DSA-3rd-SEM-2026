@@ -1,0 +1,18 @@
+1. Start.
+2. Define a node with data, left pointer and right pointer.
+3. Initialize root as NULL.
+4. Display the menu.
+5. Insert:
+   a. Create a new node.
+   b. Compare the element with root.
+   c. Insert smaller elements to the left.
+   d. Insert greater elements to the right.
+6. Delete:
+   a. Search for the element.
+   b. If no child, delete the node.
+   c. If one child, replace the node with its child.
+   d. If two children, replace it with its inorder successor.
+7. Search for the given element.
+8. Display the BST using inorder traversal.
+9. Repeat until Exit is selected.
+10. Stop.
