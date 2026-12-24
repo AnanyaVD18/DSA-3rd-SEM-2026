@@ -1,0 +1,36 @@
+Test Case 1: Insertion
+
+Insert elements:
+50, 30, 70, 20, 40, 60, 80
+
+Expected Inorder Output:
+20 30 40 50 60 70 80
+
+
+Test Case 2: Searching
+
+Search element: 40
+
+Expected Output:
+Element found
+
+
+Test Case 3: Deletion
+
+Delete element: 30
+
+Expected Inorder Output:
+20 40 50 60 70 80
+
+
+Test Case 4: Searching unavailable element
+
+Search element: 100
+
+Expected Output:
+Element not found
+
+
+Test Case 5: Deletion of unavailable element
+
+Delete element: 90
