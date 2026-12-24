@@ -1,0 +1,21 @@
+1. Start.
+2. Define an Employee structure containing ID, name and salary.
+3. Initialize the hash table with empty locations.
+4. Display the menu.
+5. Insert Employee:
+   a. Read Employee ID, name and salary.
+   b. Calculate hash index using H(K) = K mod SIZE.
+   c. Check for duplicate Employee ID.
+   d. If collision occurs, use Linear Probing.
+   e. Insert the employee into an empty location.
+6. Search Employee:
+   a. Read Employee ID.
+   b. Calculate hash index.
+   c. Search using Linear Probing.
+   d. Display employee details if found.
+   e. Otherwise display Employee not found.
+7. Display Hash Table:
+   a. Display all locations.
+   b. Display employee details or Empty.
+8. Repeat until Exit is selected.
+9. Stop.
