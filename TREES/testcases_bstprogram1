@@ -1,0 +1,17 @@
+Input Elements:
+6, 9, 5, 2, 8, 15, 24, 14, 7, 8, 5, 2
+
+Expected Inorder:
+2 5 6 7 8 9 14 15 24
+
+Expected Preorder:
+6 5 2 9 8 7 15 14 24
+
+Expected Postorder:
+2 5 7 8 14 24 15 9 6
+
+Search 15:
+The key element is present in BST.
+
+Search 100:
+The key element is not present.
