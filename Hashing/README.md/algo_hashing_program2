@@ -1,0 +1,18 @@
+1. Start.
+2. Define a node containing data and a next pointer.
+3. Initialize all hash table locations to NULL.
+4. Display the menu.
+5. Insert:
+   a. Read an integer key.
+   b. Calculate index using H(K) = K mod SIZE.
+   c. Create a new node.
+   d. If the location is empty, insert the node.
+   e. Otherwise, attach the node at the end of the linked list.
+6. Search:
+   a. Read the key.
+   b. Calculate the hash index.
+   c. Traverse the linked list at that index.
+   d. Display whether the element is found or not.
+7. Display all hash table locations.
+8. Repeat until Exit is selected.
+9. Stop.
